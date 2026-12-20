@@ -1,6 +1,6 @@
 package {
     name = "widgets_inspector"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K1240 K 属性检查器 (用户界面 / 通用控件)"
