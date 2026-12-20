@@ -1,6 +1,6 @@
 # k-widgets-inspector
 
-K1240 · 属性检查器 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1240 · 属性检查器 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 属性检查器字段校验与更新引擎，按属性类型（布尔/整数/枚举）约束值域并拦截只读属性编辑。
 
@@ -11,7 +11,7 @@ K1240 · 属性检查器 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import widgets_inspector;`：
 
 ```sh
-k add kense-labs/k-widgets-inspector --version "^0.1.0"
+k add kense-labs/k-widgets-inspector --version "^0.1.1"
 k lock
 k audit
 ```
