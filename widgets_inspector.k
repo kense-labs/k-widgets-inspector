@@ -1,7 +1,7 @@
 namespace widgets_inspector;
 
 import std;
-import .internal.core;
+import .internal.widgets_inspector_core;
 
 // kind: 0=bool (0..1), 1=int (min_v..max_v), 2=enum (0..max_v)
 struct PropertySpec {
@@ -28,7 +28,7 @@ fn inspector_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn inspect_value(prop: PropertySpec&, val: i64) -> InspectResult {
-    if !core::valid_kind(prop.kind) || prop.max_v < prop.min_v {
+    if !widgets_inspector_core::valid_kind(prop.kind) || prop.max_v < prop.min_v {
         return InspectResult { ok: false, rc: 1, value: prop.current, dirty: false };
     }
     if prop.readonly {
