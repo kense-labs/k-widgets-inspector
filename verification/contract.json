@@ -1,0 +1,8 @@
+{
+  "scope": "属性检查器字段校验与更新引擎，按属性类型（布尔/整数/枚举）约束值域并拦截只读属性编辑。",
+  "domain": "属性类型、只读标记、范围边界与目标值组合共 48 组属性检查验证。",
+  "mutant": [
+    "    if val < prop.min_v || val > prop.max_v {",
+    "    if val < prop.min_v - 100 || val > prop.max_v + 100 {"
+  ]
+}
