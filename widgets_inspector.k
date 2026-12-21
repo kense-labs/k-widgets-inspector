@@ -19,7 +19,7 @@ struct InspectResult {
     dirty: bool = false,
 }
 
-fn inspector_diagnostic(rc: i64) -> const u8[:] {
+inline fn inspector_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_property_schema"; }
     if rc == 2 { return "property_readonly"; }
@@ -27,7 +27,7 @@ fn inspector_diagnostic(rc: i64) -> const u8[:] {
     return "unknown_error";
 }
 
-fn inspect_value(prop: PropertySpec&, val: i64) -> InspectResult {
+inline fn inspect_value(prop: PropertySpec&, val: i64) -> InspectResult {
     if !widgets_inspector_core::valid_kind(prop.kind) || prop.max_v < prop.min_v {
         return InspectResult { ok: false, rc: 1, value: prop.current, dirty: false };
     }
